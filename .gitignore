@@ -1,0 +1,8 @@
+# Notice
+notice/
+
+# System directory
+sysroot/
+
+# Docker image
+*.tar.gz

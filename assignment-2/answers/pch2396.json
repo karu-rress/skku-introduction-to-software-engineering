@@ -1,0 +1,1 @@
+{"args": ["-f", "-e", "nosuch"], "stdin": "a\nhello\n.\nw\nq\n"}
