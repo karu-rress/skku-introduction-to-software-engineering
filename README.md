@@ -19,7 +19,7 @@ This repository contains assignments for the **[SWE3002] Introduction to Softwar
 |---|---|---|
 | [Assignment 1](./assignment1/) | Manual Test-Case Generation | Manually generate test-cases that maximize code coverage. |
 | [Assignment 2](./assignment2/) | Manual Crash Test Case Generation | Find inputs that cause programs to crash. |
-| [Sungkyun Road](./sungkyun-road/) | Team Project: Sungkyun Road | Graduation Simulator & Academic Planner for SKKU |
+| [Sungkyun Road](./sungkyun-road/) | Team Project: Sungkyun Road | Smart Academic Planner & Graduation Simulator |
 
 Each assignment directory contains its own source code and README with project-specific details and instructions.
 
@@ -27,14 +27,13 @@ Each assignment directory contains its own source code and README with project-s
 - Ubuntu 22.04 LTS
 - Docker
 
+For the team project, please refer to the README in the [sungkyun-road](./sungkyun-road/) directory for additional requirements.
+
 ## Getting Started
 
 1. Clone this repository.
 2. Navigate to the directory of the assignment you want to explore.
 3. Follow the instructions in that directory's README.
-
-<!-- ## Usage -->
-<!-- for subject-based repo, use ### to designate a program -->
 
 ## Project Structure
 ```
@@ -43,5 +42,6 @@ Each assignment directory contains its own source code and README with project-s
 ├── assignment1/
 ├── assignment2/
 ├── sungkyun-road/
+│   └── web-demo/
 └── README.md
 ```
