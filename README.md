@@ -1,8 +1,7 @@
 # [SKKU] Introduction to Software Engineering
 <!-- Overview -->
-This repository contains assignments for the **[SWE3002] Introduction to Software Engineering** course at Sungkyunkwan University in Fall 2026. The assignments cover ~~TODO~~.
+This repository contains assignments for the **[SWE3002] Introduction to Software Engineering** course at Sungkyunkwan University in Fall 2026. The assignments cover manual test-case generation, manual crash test case generation, and the team project.
 
-<!-- ## Features : for project-based repository -->
 
 ## Course Information
 
@@ -12,35 +11,27 @@ This repository contains assignments for the **[SWE3002] Introduction to Softwar
 | **Institution** | Sungkyunkwan University |
 | **Department** | Dept. of Computer Science and Engineering |
 | **Semester** | Fall 2026 |
-| **Grade** |  |
+| **Grade** | - |
 
 ## Assignments
-<!--
+
 | Assignment | Topic | Description |
 |---|---|---|
-| [Assignment 1](./assignment-1/) | Measure Execution Time | Measure the execution time of Java methods |
-| [Assignment 2](./assignment-2/) | Java and C-style Programming | Compare Java programs with C-style implementations |
-| [Assignment 3](./assignment-3/) | Picture Search CLI | Picture/Stuff Search Program |
-| [Assignment 4](./assignment-4/) | Generic ArrayList | Implement array-list data structures, including a generic `MyArrayList<E>`. |
-| [Assignment 5](./assignment-5/) | Picture Search GUI | Develop a graphical user interface for the Picture Search application. |
-| [Assignment 6](./assignment-6/) | Picture Search Application | Integrate event handling and application functionality into the Picture Search GUI. |
-| [Final](./final/) | Refactored Picture Search | Refactor the Picture Search application with targeted code-structure improvements. |
+| [Assignment 1](./assignment1/) | Manual Test-Case Generation | Manually generate test-cases that maximize code coverage. |
+| [Assignment 2](./assignment2/) | Manual Crash Test Case Generation | Find inputs that cause programs to crash. |
+| [Sungkyun Road](./sungkyun-road/) | Team Project: Sungkyun Road | Graduation Simulator & Academic Planner for SKKU |
 
 Each assignment directory contains its own source code and README with project-specific details and instructions.
--->
+
 ## Requirements
-<!--
-- JDK 21
-- Java Swing (for GUI-based assignments, included in the JDK)
--->
+- Ubuntu 22.04 LTS
+- Docker
+
 ## Getting Started
 
-<!-- for subject-based, specific installation method should be post on internal README files 
 1. Clone this repository.
 2. Navigate to the directory of the assignment you want to explore.
-3. Configure JDK 21 in your development environment.
-4. Follow the instructions in that directory's README to compile and run the project.
--->
+3. Follow the instructions in that directory's README.
 
 <!-- ## Usage -->
 <!-- for subject-based repo, use ### to designate a program -->
@@ -49,32 +40,8 @@ Each assignment directory contains its own source code and README with project-s
 ```
 <!--
 .
-├── assets/
-├── assignment-1/
-├── assignment-2/
-├── assignment-3/
-├── assignment-4/
-├── assignment-5/
-├── assignment-6/
-├── final/
+├── assignment1/
+├── assignment2/
+├── sungkyun-road/
 └── README.md
 ```
-- `assignment-1/` – Java execution-time measurement
-- `assignment-2/` – Java and C-style programming comparison
-- `assignment-3/` – Command-line Picture Search application
-- `assignment-4/` – Array-list implementations and generic programming
-- `assignment-5/` – Picture Search GUI
-- `assignment-6/` – Picture Search application with event handling
-- `final/` – Refactored version of the Picture Search application
-- `assets/` – Repository-level images and other documentation assets
--->
-## Architecture
-
-<!-- ## Implementation Details --> <!-- Algorithms, Design decisions, why implemented in such way... -->
-
-<!-- ## Documentation -->
-
-<!-- ## Licnese -->
-
-<!-- ## Acknowledgements : libraries used, references, etc -->
-
