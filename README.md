@@ -11,7 +11,7 @@ This repository contains assignments for the **[SWE3002] Introduction to Softwar
 | **Institution** | Sungkyunkwan University |
 | **Department** | Dept. of Computer Science and Engineering |
 | **Semester** | Fall 2026 |
-| **Grade** | - |
+| **Grade** | A+ |
 
 ## Assignments
 
